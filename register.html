@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="center">
+
+<div class="card">
+    <h2>Student Registration</h2>
+
+    <form action="login.html">
+
+        <input type="text" placeholder="Student Name" required>
+
+        <input type="text"
+               placeholder="Enrolment Number"
+               required
+               pattern="[0-9]{6,12}"
+               title="Enter valid numeric enrolment number">
+
+        <input type="email" placeholder="Email ID" required>
+
+        <input type="password"
+               placeholder="Password"
+               required
+               minlength="4">
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p>Already Registered? <a href="login.html">Login</a></p>
+</div>
+
+</body>
+</html>

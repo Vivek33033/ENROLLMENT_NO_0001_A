@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+    <h1>Student Dashboard</h1>
+    <h3>Welcome, Enrolment No: <span id="studentID"></span></h3>
+
+    <div class="card">
+        <h2>Select Elective Subject</h2>
+
+        <form>
+             <label><input type="radio" name="subject"> DevOps</label><br>
+            <label><input type="radio" name="subject" required> NLP</label><br>
+            <label><input type="radio" name="subject"> IoT</label><br>
+           
+            <button type="submit">Save Selection</button>
+        </form>
+    </div>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+document.getElementById("studentID").innerText = params.get("enroll");
+</script>
+
+</body>
+</html>
